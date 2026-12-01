@@ -105,7 +105,7 @@ School of Political Science & Economics - Bachelor in Economics (Apr 2018 - Mar 
 
 
 ## Data Analytics and Data Science Training
-- Datamix Data Science School（Sep 2025 - Jun 2026): Data Scientist Training Program
+- [Datamix Data Science School](https://www.openbadge-global.com/api/v1.0/openBadge/v2/Wallet/Public/GetAssertionShare/OHYxT0dKUE4rYk1rejhlSytFMTc2UT09)（Sep 2025 - Jun 2026): Data Scientist Training Program
   - Completed Royal Statistical Society (RSS)-accredited program; completion fulfills one of the requirements for the RSS International Data Analyst qualification.
   - Coursework: data visualization, exploratory data analysis (EDA), hypothesis testing, linear and logistic regression, causal inference, principal component analysis, supervised and unsupervised learning, time-series analysis, and random forests using tools such as Python, R, SQL, Excel, and Tableau.
 
