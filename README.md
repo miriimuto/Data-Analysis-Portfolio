@@ -26,15 +26,18 @@ This is a repository to showcase skills, share projects and track my progress in
   - SPSS
     - [Regional Factors of Healthy Life Expectancy in Japan](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Healthy_Life_Expectancy_Factors.pdf)
   - Excel / Google Sheets
-  - 
 
       
 - [Education](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#education)
+
+- [Data Analytics/Science Training](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#Data-Analytics-Science-Training)
+
+- [Skills](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#skills)
   
 - [Certificates](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#certificates)
   
 - [Contact](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#contacts)
-  
+
 
 
 ## Portfolio Projects
@@ -116,21 +119,19 @@ Apr 2018 - Mar 2023
   - Completed 1-month training program studying survey design, data collection and analysis, including interview techniques and interview guide development.
 
 
-## Certificates
-- [SQL Essential Training](https://www.linkedin.com/in/miriimuto/?locale=en-US)(Aug 2023) (LinkedIn Learning - National Association of State Boards of Accountancy)
-- Japan Statistical Society Certificate, Grade 2 (Nov 2026)
-  - regression analysis, calculus, matrix algebra, and hypothesis testing
 
 ## Skills
 - Programming: R, Python, SQL, HTML/CSS
 - Software: Excel, SPSS, Git, Tableau
 
 
+
 ## Certificates
-The best way to showcase skills is by doing and sharing your job done but sometimes certificates appear to be as an indirect result. Here's a list of the ones I have (in reverse-chronological order, with the date of completion in brackets):
-- [Google Data Analytics Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/LRQ498UKBBSJ?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=prof) (Sep 2022) (Coursera - Google)
-- [Tableau](https://www.coursera.org/account/accomplishments/verify/62LME4DV8CUV) (Oct 2022) (Coursera - University of California, Davis)
-- [Python for Data Science](https://coursera.org/share/a16ecd3de61dd794199c452586cba90c) (Feb 2023) (Coursera - University of Colorado Boulder)
+- [SQL Essential Training](https://www.linkedin.com/in/miriimuto/?locale=en-US)(Aug 2023) (LinkedIn Learning - National Association of State Boards of Accountancy)
+- Japan Statistical Society Certificate, Grade 2 (Nov 2026)
+  - regression analysis, calculus, matrix algebra, and hypothesis testing
+
+
 
 ## Contacts
 - Email: miriimuto@icloud.com
