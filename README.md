@@ -10,13 +10,13 @@ During my studies, I especially worked on data analysis on social matters such a
 
 In my free time, I enjoy cooking, doing Japanese tea ceremonies, reading comic books, and watching anime!
 
-My CV in pdf.
+[My CV](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/dde94a7d91ecd92c29e159f8f9573f2bb0ef5392/Mirii%20Muto%20Harayama%20CV.pdf) in pdf.
 
 This is a repository to showcase skills, share projects and track my progress in Data Analytics / Data Science related topics.
 
 ## Table of Contents
-- [About](https://github.com/tiannaparris/Data-Analysis-Portfolio/blob/main/README.md#about)
-- [Portfolio Projects](https://github.com/tiannaparris/Data-Analysis-Portfolio/blob/main/README.md#portfolio-projects)
+- [About](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/dde94a7d91ecd92c29e159f8f9573f2bb0ef5392/README.md#about)
+- [Portfolio Projects](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/dde94a7d91ecd92c29e159f8f9573f2bb0ef5392/README.md#portfolio-projects)
   - Python
     - [Critical Factors for Financial Resilience of Low-income Households in Kenya](https://github.com/tiannaparris/Data-Analysis-Portfolio#analyzing-the-factors-contributing-to-the-success-of-a-movie)
     - [Tech Store Sales Analysis](https://github.com/tiannaparris/Data-Analysis-Portfolio#tech-store-sales-analysis)  
