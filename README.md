@@ -41,13 +41,13 @@ In this section I will list data analytics projects briefly describing the techn
 
 ### Critical Factors for Financial Resilience of Low-income Households in Kenya
 **English Code:** [`Kenya_Financial_Resilience_Factors.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Kenya_Financial_Resilience_Factors.ipynb)（English Code is AI-translated from Japanese Code : [`ケニア低所得者の金融レジリエンス分析.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_Japanese/blob/main/%E3%82%B1%E3%83%8B%E3%82%A2%E4%BD%8E%E6%89%80%E5%BE%97%E8%80%85%E3%81%AE%E9%87%91%E8%9E%8D%E3%83%AC%E3%82%B7%E3%82%99%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B9%E5%88%86%E6%9E%90.ipynb)
-）
-
+)
 
 **Goal:** To determine what factors contribute the most to the financial resilience of lower-income individuals in Kenya by logistic regression analysis.
 
+**Description:** The project focused on analyzing 283 respondents from the bottom 60% of income in Kenya from the World Bank Global Findex database. The dataset included 20 indicators such as attribute variables including gender, age, and education, and finance related variables including mobile money use and save. 
+The dependent variable was defined as the ability to cover living expenses for at least two months after losing the main source of income. 
 
-**Description:** The project focused on analyzing 283 respondents from the bottom 60% of income in Kenya from the World Bank Global Findex database. The dataset included 20 indicators such as attribute variables including gender, age, and education, and finance related variables including mobile money use and save. The dependent variable was defined as the ability to cover living expenses for at least two months after losing the main source of income.
 The project involved loading the data, cleaning and preprocessing it, performing exploratory data analysis (EDA), and implementing logistic regression. 
 
 **Skills:** data cleaning, data analysis, exploratory data analysis (EDA), hypothesis testing, data visualization, logistic regression.
@@ -55,6 +55,7 @@ The project involved loading the data, cleaning and preprocessing it, performing
 **Technology:** Python, Pandas, Numpy, Seaborn, Matplotlib, Statsmodels, Sklearn.
 
 **Results:** In the final model, remittances（sending money to family or friends), borrowing (borrowing money from family or friends), natural disaster experience, and internet use were associated with resilience.
+
 
 ### Tech Store Sales Analysis
 
@@ -94,11 +95,12 @@ The project involved loading the data, cleaning and preprocessing it, performing
 
 
 
-### Legendary Pokémon Analysis
+### Factors Associated with Under-Five Mortality Across Countries
+
+**English Code:** [`Under_Five_Mortality_Factors.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/154d18d7eb53577501fa0ba74aed9a92617cb519/Under_Five_Mortality_Factors.ipynb)（English Code is AI-translated from Japanese Code : [`世界の乳幼児死亡率の要因分析.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_Japanese/blob/a0599c70329a66874b4e96e1a18344bdd33d1815/%E4%B8%96%E7%95%8C%E3%81%AE%E4%B9%B3%E5%B9%BC%E5%85%90%E6%AD%BB%E4%BA%A1%E7%8E%87%E3%81%AE%E8%A6%81%E5%9B%A0%E5%88%86%E6%9E%90.ipynb)
+)
 
 **Goal:** To predict Pokémon status based on their characteristics and rank their importance in determining whether a Pokémon is classified as legendary.
-
-**Code:** [`Legendary Pokémon Analysis (Study Project)`](https://github.com/tiannaparris/PortfolioProjects/blob/main/Legendary%20Pok%C3%A9mon%20Analysis.ipynb)
 
 **Description:** The dataset contains a list of  Pokémon.  The records include their characteristics such as attack, defense, type and size. The project includes the following steps: data loading, data cleaning EDA (exploratory data analysis), analyzing characteristics of different Pokémon.
 
