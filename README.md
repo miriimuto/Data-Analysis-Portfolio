@@ -87,29 +87,33 @@ This project includes the following steps: dataset merging and construction on s
 
 **Skills:** dataset merging, dataset construction, data cleaning, exploratory data analysis (EDA), data visualization, correlation, multiple linear regression (MLR)
 
-**Technology:** 
+**Technology:** SPSS, Excel
 
 **Results:** 2 MLR models were created for female and male. Employment, sports participation, and vegetable intake associated with men’s healthy life expectancy; per capita income, age at first marriage, and leisure time were significantly related to women’s.
 
 
 
 
-
-
-
-
 ## Education
-University of Colorado, Boulder: 
-Master of Science - MS, Data Science,
-Dec 2022 - Dec 2024
+Meiji University: 
+School of Political Science & Economics - Bachelor in Economics,
+Apr 2018 - Mar 2023
 
-The University of the West Indies, Mona:
-Bachelor's degree, Biochemistry and Molecular Biology,
-2019 - 2022
 
-Pre University School:
-Associate's degree, Science and Mathematics,
-2017 - 2019
+
+## Data Analytics/Science Training
+- Datamix Data Science School（Sep 2025 - Jun 2026): Data Scientist Training Program
+  - Completed Royal Statistical Society (RSS)-accredited program; completion fulfills one of the requirements for the RSS International Data Analyst qualification.
+  - Coursework: data visualization, exploratory data analysis (EDA), hypothesis testing, linear and logistic regression, causal inference, principal component analysis, supervised and unsupervised learning, time-series analysis, and random forests using tools such as Python, R, SQL, Excel, and Tableau.
+
+- FASID (Foundation for Advanced Studies on International Development)（Sep 2025）: Introduction to Statistics for International Development Practitioners
+  - Completed 1-month training program studying quantitative survey design, descriptive and inferential statistics, t-tests using Excel and R.
+  
+- FASID (Foundation for Advanced Studies on International Development)(Sep 2024): Introduction to Qualitative Research Methods
+  - Completed 1-month training program studying survey design, data collection and analysis, including interview techniques and interview guide development.
+
+
+
 
 ## Certificates
 The best way to showcase skills is by doing and sharing your job done but sometimes certificates appear to be as an indirect result. Here's a list of the ones I have (in reverse-chronological order, with the date of completion in brackets):
