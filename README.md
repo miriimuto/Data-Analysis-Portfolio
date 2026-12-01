@@ -117,8 +117,9 @@ Apr 2018 - Mar 2023
 
 
 ## Certificates
-- Japan Statistical Society Certificate, Grade 2 - regression analysis, calculus, matrix algebra, and hypothesis testing, 2026
-- 
+- [SQL Essential Training](https://www.linkedin.com/in/miriimuto/?locale=en-US)(Aug 2023) (LinkedIn Learning - National Association of State Boards of Accountancy)
+- Japan Statistical Society Certificate, Grade 2 (Nov 2026)
+  - regression analysis, calculus, matrix algebra, and hypothesis testing
 
 ## Skills
 - Programming: R, Python, SQL, HTML/CSS
