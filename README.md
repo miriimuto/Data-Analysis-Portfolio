@@ -93,6 +93,7 @@ The project involved loading the data, cleaning and preprocessing it, performing
 
 **Technology:** SQL Server
 
+**Results:** Python functions that calculated and visually presented the sales data by month, city, and the most commonly sold items. Additionally, the reasons for the high frequency of these items being sold were analyzed and provided as insights.
 
 
 ### Factors Associated with Under-Five Mortality Across Countries
@@ -100,13 +101,16 @@ The project involved loading the data, cleaning and preprocessing it, performing
 **English Code:** [`Under_Five_Mortality_Factors.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/154d18d7eb53577501fa0ba74aed9a92617cb519/Under_Five_Mortality_Factors.ipynb)（English Code is AI-translated from Japanese Code : [`世界の乳幼児死亡率の要因分析.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_Japanese/blob/a0599c70329a66874b4e96e1a18344bdd33d1815/%E4%B8%96%E7%95%8C%E3%81%AE%E4%B9%B3%E5%B9%BC%E5%85%90%E6%AD%BB%E4%BA%A1%E7%8E%87%E3%81%AE%E8%A6%81%E5%9B%A0%E5%88%86%E6%9E%90.ipynb)
 )
 
-**Goal:** To predict Pokémon status based on their characteristics and rank their importance in determining whether a Pokémon is classified as legendary.
+**Goal:** The aim is to explore broadly which factors are associated with under-five mortality across countries.
 
-**Description:** The dataset contains a list of  Pokémon.  The records include their characteristics such as attack, defense, type and size. The project includes the following steps: data loading, data cleaning EDA (exploratory data analysis), analyzing characteristics of different Pokémon.
+**Description:** Using UNICEF 145 country-level data on under-five mortality from 1995–1996, this analysis examines 8 factors and identifies factors that may be associated with child mortality through simple and multiple regression analyses. The project includes the following steps: data loading, data cleaning EDA (exploratory data analysis), simple linear regression (SLR), multiple linear regression (MLR), regression diagnostics, R-squared, model selection.
 
 **Skills:** data cleaning, data analysis, data visualization.
 
-**Technology:** Tidyverse 
+**Technology:** Tidyverse, ggplot, GGally.
+
+**Results:** The final model had an adjusted R² of 0.939 and maternal literacy, polio vaccination, and access to safe water were significant
+predictors of under-five mortality.
 
 
 
