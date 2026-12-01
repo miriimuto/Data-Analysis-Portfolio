@@ -84,10 +84,16 @@ The project involved loading the data, cleaning and preprocessing it, performing
 **Technology:** SQL Server
 
 
-### Covid 19 Data Exploration
-**Code:** [`COVID Portfolio Project.sql`](https://github.com/tiannaparris/PortfolioProjects/blob/main/COVID%20Portfolio%20Project.sql)
+### Regional Factors of Healthy Life Expectancy in Japan
+**English Code:** [`Kenya_Financial_Resilience_Factors.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Kenya_Financial_Resilience_Factors.ipynb)（English Code is AI-translated from Japanese Code : [`ケニア低所得者の金融レジリエンス分析.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_Japanese/blob/main/%E3%82%B1%E3%83%8B%E3%82%A2%E4%BD%8E%E6%89%80%E5%BE%97%E8%80%85%E3%81%AE%E9%87%91%E8%9E%8D%E3%83%AC%E3%82%B7%E3%82%99%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B9%E5%88%86%E6%9E%90.ipynb)
+)
 
-**Description:** The dataset contains records of Covid-19 cases, deaths and vaccine records by country in 2020-2021. This project includes the following steps: data loading, data cleaning and preprocessing and EDA (exploratory data analysis).
+**Goal:** To examine the sales history of the store and extract insights on its performance, as well as to identify potential improvements that can be implemented.
+
+
+**Description:** 
+
+The dataset contains records of Covid-19 cases, deaths and vaccine records by country in 2020-2021. This project includes the following steps: data loading, data cleaning and preprocessing and EDA (exploratory data analysis).
 
 **Skills:** Joins, CTE's, Temp Tables, Windows Functions, Aggregate Functions, Creating Views, Converting Data Types
 
