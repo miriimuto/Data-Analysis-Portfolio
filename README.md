@@ -54,7 +54,7 @@ The project involved loading the data, cleaning and preprocessing it, performing
 
 **Technology:** Python, Pandas, Numpy, Seaborn, Matplotlib, Statsmodels, Sklearn.
 
-**Results:** In the final model, remittances, borrowing, natural disaster experience, and internet use were associated with resilience.
+**Results:** In the final model, remittances（sending money to family or friends), borrowing (borrowing money from family or friends), natural disaster experience, and internet use were associated with resilience.
 
 ### Tech Store Sales Analysis
 
