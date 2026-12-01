@@ -100,8 +100,7 @@ This project includes the following steps: dataset merging and construction on s
 
 ## Education
 Meiji University: 
-School of Political Science & Economics - Bachelor in Economics,
-Apr 2018 - Mar 2023
+School of Political Science & Economics - Bachelor in Economics (Apr 2018 - Mar 2023)
 
 
 
