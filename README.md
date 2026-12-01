@@ -50,7 +50,7 @@ The dependent variable was defined as the ability to cover living expenses for a
 
 The project involved loading the data, cleaning and preprocessing it, performing exploratory data analysis (EDA), and implementing logistic regression. 
 
-**Skills:** data cleaning, data analysis, exploratory data analysis (EDA), hypothesis testing, data visualization, logistic regression.
+**Skills:** dataset construction, data cleaning, feature engineering, exploratory data analysis (EDA), hypothesis testing, data visualization, logistic regression.
 
 **Technology:** Python, Pandas, Numpy, Seaborn, Matplotlib, Statsmodels, Sklearn.
 
@@ -85,17 +85,22 @@ The project involved loading the data, cleaning and preprocessing it, performing
 
 
 ### Regional Factors of Healthy Life Expectancy in Japan
-**English Code:** [`Healthy_Life_Expectancy_Factors.pdf`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/8b69d715ae5ccda67471617bf117b031d5414c90/Healthy_Life_Expectancy_Factors.pdf)（English Code is AI-translated from Japanese Code : [`健康寿命の要因分析.pdf`](https://github.com/miriimuto/Data_Analysis_Portfolio_Japanese/blob/65503f579deddf16c07c9fe896c80321354e6b69/%E5%81%A5%E5%BA%B7%E5%AF%BF%E5%91%BD%E3%81%AE%E8%A6%81%E5%9B%A0%E5%88%86%E6%9E%90.pdf)
+**English Code:** [`Healthy_Life_Expectancy_Factors.pdf`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Healthy_Life_Expectancy_Factors.pdf)（English Code is AI-translated from Japanese Code : [`健康寿命の要因分析.pdf`](https://github.com/miriimuto/Data_Analysis_Portfolio_Japanese/blob/main/%E5%81%A5%E5%BA%B7%E5%AF%BF%E5%91%BD%E3%81%AE%E8%A6%81%E5%9B%A0%E5%88%86%E6%9E%90.pdf)
 )
 
 **Goal:** To examine the sales history of the store and extract insights on its performance, as well as to identify potential improvements that can be implemented.
+To ex
 
 
 **Description:** 
+Analyzed individual-level data from Japan’s Ministry of Health, Labor and Welfare using correlation and multiple analysis to
+examine factors associated with individual’s healthy life expectancy, separately by gender.
+• Employment, sports participation, and vegetable intake associated with men’s healthy life expectancy; per capita income, age
+at first marriage, and leisure time were significantly related to women’s.
 
 The dataset contains records of Covid-19 cases, deaths and vaccine records by country in 2020-2021. This project includes the following steps: data loading, data cleaning and preprocessing and EDA (exploratory data analysis).
 
-**Skills:** Joins, CTE's, Temp Tables, Windows Functions, Aggregate Functions, Creating Views, Converting Data Types
+**Skills:** dataset merging, dataset construction, data cleaning, exploratory data analysis (EDA), data visualization, correlation, multiple linear regression (MLR)
 
 **Technology:** SQL Server
 
