@@ -63,7 +63,7 @@ After cleaning the data and engineering variables, I conducted exploratory data 
 **English Code:** [`Under_Five_Mortality_Factors.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/154d18d7eb53577501fa0ba74aed9a92617cb519/Under_Five_Mortality_Factors.ipynb)（English Code is AI-translated from Japanese Code : [`世界の乳幼児死亡率の要因分析.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_Japanese/blob/a0599c70329a66874b4e96e1a18344bdd33d1815/%E4%B8%96%E7%95%8C%E3%81%AE%E4%B9%B3%E5%B9%BC%E5%85%90%E6%AD%BB%E4%BA%A1%E7%8E%87%E3%81%AE%E8%A6%81%E5%9B%A0%E5%88%86%E6%9E%90.ipynb)
 )
 
-**Goal:** The goal is to identify factors associated with under-five mortality.
+**Goal:** The goal is to identify factors associated with under-five mortality by applying multiple regression analysis.
 
 **Description:** Using UNICEF 145 country-level data on under-five mortality from 1995–1996, this analysis examines 8 factors and identifies that associate with child mortality. The project includes the following steps: EDA using a scatterplot matrix to examine the relationships among variables and the outcome; assessment of linearity through simple regression models for selected independent variables; multiple regression analysis; model refinement through multicollinearity checks and regression diagnostics; fitting multiple models, including models with log-transformed variables; and model selection.
 
@@ -79,31 +79,17 @@ predictors of under-five mortality.
 **English Code:** [`Healthy_Life_Expectancy_Factors.pdf`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Healthy_Life_Expectancy_Factors.pdf)（English Code is AI-translated from Japanese Code : [`健康寿命の要因分析.pdf`](https://github.com/miriimuto/Data_Analysis_Portfolio_Japanese/blob/main/%E5%81%A5%E5%BA%B7%E5%AF%BF%E5%91%BD%E3%81%AE%E8%A6%81%E5%9B%A0%E5%88%86%E6%9E%90.pdf)
 )
 
-**Goal:** To examine the sales history of the store and extract insights on its performance, as well as to identify potential improvements that can be implemented.
-To ex
-
+**Goal:** To examine the average healthy life expectancy of 47 prefectures in Japan to identify potential factors contributing it through multiple regression analysis.
 
 **Description:** 
-Analyzed individual-level data from Japan’s Ministry of Health, Labor and Welfare using correlation and multiple analysis to
-examine factors associated with individual’s healthy life expectancy, separately by gender.
-
-This project includes the following steps: dataset merging and construction from 
-
-19 independent variables were grouped into 3 categories: economic indicators, social activity indicators, and health indicators. I conducted separate multiple regression analyses for each group using SPSS. I then created a new multiple regression model using only representative variables from those analyses and examined, separately for men and women, which characteristics and behaviors contribute to healthy life expectancy.
-
-This project includes the following steps: investigate correlation between average life expectancy and average healthy life expectancy, then 19 indicators data cleaning and preprocessing and EDA (exploratory data analysis).
-Analyzed individual-level data from Japan’s Ministry of Health, Labor and Welfare using correlation and multiple analysis to
-examine factors associated with individual’s healthy life expectancy, separately by gender.
-• Employment, sports participation, and vegetable intake associated with men’s healthy life expectancy; per capita income, age
-at first marriage, and leisure time were significantly related to women’s.
-
-The dataset contains records of Covid-19 cases, deaths and vaccine records by country in 2020-2021. This project includes the following steps: data loading, data cleaning and preprocessing and EDA (exploratory data analysis).
+19 independent variables were grouped into 3 categories: economic indicators, social activity indicators, and health indicators. 
+This project includes the following steps: dataset merging and construction on statistical database of Japan’s Ministry of Health, Labor and Welfare, separate multiple regression analyses for each categories, a new multiple regression model using only representative variables from those analyses. 
 
 **Skills:** dataset merging, dataset construction, data cleaning, exploratory data analysis (EDA), data visualization, correlation, multiple linear regression (MLR)
 
-**Technology:** SQL Server
+**Technology:** 
 
-**Results:** Python functions that calculated and visually presented the sales data by month, city, and the most commonly sold items. Additionally, the reasons for the high frequency of these items being sold were analyzed and provided as insights.
+**Results:** 2 MLR models were created for female and male. Employment, sports participation, and vegetable intake associated with men’s healthy life expectancy; per capita income, age at first marriage, and leisure time were significantly related to women’s.
 
 
 
