@@ -58,31 +58,21 @@ After cleaning the data and engineering variables, I conducted exploratory data 
 **Results:** In the final model, remittances（sending money to family or friends), borrowing (borrowing money from family or friends), natural disaster experience, and internet use were associated with resilience.
 
 
-### Tech Store Sales Analysis
+### Factors Associated with Under-Five Mortality Across Countries
 
-**Goal:** To examine the sales history of the store and extract insights on its performance, as well as to identify potential improvements that can be implemented.
+**English Code:** [`Under_Five_Mortality_Factors.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/154d18d7eb53577501fa0ba74aed9a92617cb519/Under_Five_Mortality_Factors.ipynb)（English Code is AI-translated from Japanese Code : [`世界の乳幼児死亡率の要因分析.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_Japanese/blob/a0599c70329a66874b4e96e1a18344bdd33d1815/%E4%B8%96%E7%95%8C%E3%81%AE%E4%B9%B3%E5%B9%BC%E5%85%90%E6%AD%BB%E4%BA%A1%E7%8E%87%E3%81%AE%E8%A6%81%E5%9B%A0%E5%88%86%E6%9E%90.ipynb)
+)
 
-**Code:** [`Tech Store Sales Analysis.ipynb`](https://github.com/tiannaparris/PortfolioProjects/blob/main/Tech%20Store%20Sales%20Analysis.ipynb)
+**Goal:** The goal was to identify factors associated with under-five mortality and provide findings that could inform support programs run by international organizations such as UNICEF, as well as government policies. 
 
-**Description:** The dataset contains a list of sales records.  The records include the products for sale and order information(order id, order date, price, quantity ordered and purchase address). The project includes the following steps: data loading, data cleaning and preprocessing, EDA (exploratory data analysis), analyzing sales data and hypothesis testing.
+**Description:** Using UNICEF 145 country-level data on under-five mortality from 1995–1996, this analysis examines 8 factors and identifies factors that may be associated with child mortality. The project includes the following steps: EDA using a scatterplot matrix to examine the relationships among 8 independent variables and the outcome; assessment of linearity through simple regression models for selected independent variables; multiple regression analysis; model refinement through multicollinearity checks and regression diagnostics; fitting multiple models, including models with log-transformed variables; and model selection.
 
-**Skills:** data cleaning, data analysis, hypothesis testing, data visualization.
+**Skills:** data loading, data cleaning, EDA (exploratory data analysis), simple linear regression (SLR), multiple linear regression (MLR), regression diagnostics, R-squared, model selection
 
-**Technology:** Python, Pandas, Matplotlib.
+**Technology:** Tidyverse, ggplot, GGally.
 
-**Results:** Python functions that calculated and visually presented the sales data by month, city, and the most commonly sold items. Additionally, the reasons for the high frequency of these items being sold were analyzed and provided as insights.
-
-
-
-### Nashville Housing Data Cleaning
-**Code:** [`Data Cleaning Project Queries: Nashville Housing.sql`](https://github.com/tiannaparris/PortfolioProjects/blob/main/Data%20Cleaning%20Project%20Queries:%20Nashville%20Housing.sql)
-
-**Description:** The dataset contains a list of houses that have been sold in Nashville between 2013 and 2019. This project includes the following steps: data loading, data cleaning and preprocessing.
-
-
-**Skills:** DML(Data Manipulation Language), DQL (Data Query Language), DDL (Data Definition Language).
-
-**Technology:** SQL Server
+**Results:** The final model had an adjusted R² of 0.939 and maternal literacy, polio vaccination, and access to safe water were significant
+predictors of under-five mortality.
 
 
 ### Regional Factors of Healthy Life Expectancy in Japan
@@ -110,21 +100,7 @@ The dataset contains records of Covid-19 cases, deaths and vaccine records by co
 **Results:** Python functions that calculated and visually presented the sales data by month, city, and the most commonly sold items. Additionally, the reasons for the high frequency of these items being sold were analyzed and provided as insights.
 
 
-### Factors Associated with Under-Five Mortality Across Countries
 
-**English Code:** [`Under_Five_Mortality_Factors.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/154d18d7eb53577501fa0ba74aed9a92617cb519/Under_Five_Mortality_Factors.ipynb)（English Code is AI-translated from Japanese Code : [`世界の乳幼児死亡率の要因分析.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_Japanese/blob/a0599c70329a66874b4e96e1a18344bdd33d1815/%E4%B8%96%E7%95%8C%E3%81%AE%E4%B9%B3%E5%B9%BC%E5%85%90%E6%AD%BB%E4%BA%A1%E7%8E%87%E3%81%AE%E8%A6%81%E5%9B%A0%E5%88%86%E6%9E%90.ipynb)
-)
-
-**Goal:** The aim is to explore broadly which factors are associated with under-five mortality across countries.
-
-**Description:** Using UNICEF 145 country-level data on under-five mortality from 1995–1996, this analysis examines 8 factors and identifies factors that may be associated with child mortality through simple and multiple regression analyses. The project includes the following steps: data loading, data cleaning EDA (exploratory data analysis), simple linear regression (SLR), multiple linear regression (MLR), regression diagnostics, R-squared, model selection.
-
-**Skills:** data cleaning, data analysis, data visualization.
-
-**Technology:** Tidyverse, ggplot, GGally.
-
-**Results:** The final model had an adjusted R² of 0.939 and maternal literacy, polio vaccination, and access to safe water were significant
-predictors of under-five mortality.
 
 
 
