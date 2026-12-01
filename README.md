@@ -47,12 +47,12 @@ In this section I will list data analytics projects briefly describing the techn
 **Goal:** To determine what factors contribute the most to the financial resilience of lower-income individuals in Kenya by logistic regression analysis.
 
 
-**Description:** The project focused on analyzing 283 respondents from the bottom 60% of income in Kenya from the World Bank Global Findex database. The dataset included 21 indicators such as attribute variables including gender, age, and education, and finance related variables including mobile money use and save. The dependent variable was defined as the ability to cover living expenses for at least two months after losing the main source of income.
+**Description:** The project focused on analyzing 283 respondents from the bottom 60% of income in Kenya from the World Bank Global Findex database. The dataset included 20 indicators such as attribute variables including gender, age, and education, and finance related variables including mobile money use and save. The dependent variable was defined as the ability to cover living expenses for at least two months after losing the main source of income.
 The project involved loading the data, cleaning and preprocessing it, performing exploratory data analysis (EDA), and implementing logistic regression. 
 
-**Skills:** data cleaning, data analysis, hypothesis testing, data visualization, logistic regression.
+**Skills:** data cleaning, data analysis, exploratory data analysis (EDA), hypothesis testing, data visualization, logistic regression.
 
-**Technology:** Python, Pandas, Numpy, Seaborn, Matplotlib, SciPy.
+**Technology:** Python, Pandas, Numpy, Seaborn, Matplotlib, Statsmodels, Sklearn.
 
 **Results:** In the final model, remittances, borrowing, natural disaster experience, and internet use were associated with resilience.
 
