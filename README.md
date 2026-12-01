@@ -30,7 +30,7 @@ This is a repository to showcase skills, share projects and track my progress in
       
 - [Education](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#education)
 
-- [Data Analytics & Data Science Training](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#Data-Analytics-&-Data-Science-Training)
+- [Data Analytics and Data Science Training](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#Data-Analytics-and-Data-Science-Training)
 
 - [Skills](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#skills)
   
@@ -105,7 +105,7 @@ Apr 2018 - Mar 2023
 
 
 
-## Data Analytics & Data Science Training
+## Data Analytics and Data Science Training
 - Datamix Data Science School（Sep 2025 - Jun 2026): Data Scientist Training Program
   - Completed Royal Statistical Society (RSS)-accredited program; completion fulfills one of the requirements for the RSS International Data Analyst qualification.
   - Coursework: data visualization, exploratory data analysis (EDA), hypothesis testing, linear and logistic regression, causal inference, principal component analysis, supervised and unsupervised learning, time-series analysis, and random forests using tools such as Python, R, SQL, Excel, and Tableau.
