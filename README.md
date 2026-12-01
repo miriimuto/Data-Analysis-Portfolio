@@ -10,27 +10,27 @@ During my studies, I especially worked on data analysis on social matters such a
 
 In my free time, I enjoy cooking, doing Japanese tea ceremonies, reading comic books, and watching anime!
 
-[My CV](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/dde94a7d91ecd92c29e159f8f9573f2bb0ef5392/Mirii%20Muto%20Harayama%20CV.pdf) in pdf.
+[My CV](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Mirii%20Muto%20Harayama%20CV.pdf) in pdf.
 
 This is a repository to showcase skills, share projects and track my progress in Data Analytics / Data Science related topics.
 
 
 ## Table of Contents
-- [About](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/dde94a7d91ecd92c29e159f8f9573f2bb0ef5392/README.md#about)
+- [About](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#about)
   
-- [Portfolio Projects](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/dde94a7d91ecd92c29e159f8f9573f2bb0ef5392/README.md#portfolio-projects)
+- [Portfolio Projects](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#portfolio-projects)
   - Python
-    - [Critical Factors for Financial Resilience of Low-income Households in Kenya](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/d982d2ef5ed5ec5d5605485def21a44555676378/Kenya_Financial_Resilience_Factors.ipynb)
+    - [Critical Factors for Financial Resilience of Low-income Households in Kenya](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Kenya_Financial_Resilience_Factors.ipynb)
   - R
-    - [Factors Associated with Under-Five Mortality Across Countries](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/d982d2ef5ed5ec5d5605485def21a44555676378/Under_Five_Mortality_Factors.ipynb)
+    - [Factors Associated with Under-Five Mortality Across Countries](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Under_Five_Mortality_Factors.ipynb)
   - SPSS
-    - [Regional Factors of Healthy Life Expectancy in Japan](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/d982d2ef5ed5ec5d5605485def21a44555676378/Healthy_Life_Expectancy_Factors.pdf)
+    - [Regional Factors of Healthy Life Expectancy in Japan](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Healthy_Life_Expectancy_Factors.pdf)
       
-- [Education](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/ae20d65d7e2d564db07ad43667d675b13a65eaf8/README.md#education)
+- [Education](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#education)
   
-- [Certificates](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/ae20d65d7e2d564db07ad43667d675b13a65eaf8/README.md#certificates)
+- [Certificates](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#certificates)
   
-- [Contact](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/ae20d65d7e2d564db07ad43667d675b13a65eaf8/README.md#contacts)
+- [Contact](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#contacts)
   
 
 
