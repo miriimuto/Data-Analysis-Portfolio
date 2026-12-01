@@ -6,9 +6,9 @@ Hi, I'm Mirii! I am a junior data analyst graduated from Royal Statistical Socie
 
 I have an analytical background in political science and economics. I have developed a strong foundation in political science and economics and a passion for using data to uncover meaningful insights. I am excited to bring my technical and analytical skills to the field of social sciences.
 
-During my studies, I especially worked on data analysis on social matters such as economic development and poverty alleviation, and honed my ability to work with complex data and developed a keen eye for identifying patterns and trends. I believe data analytics to be a powerful tool to uncover the facts and lead to effective countermeasures to solve social problems. 
+During my studies, I especially worked on data analysis on social matters such as economic development and poverty alleviation, and honed my ability to work with complex data and developed a keen eye for identifying patterns and trends. I believe data analytics to be a powerful tool to uncover the facts and lead to effective countermeasures to solve social problems. I am always looking for opportunities to expand my knowledge and skills.
 
-In my free time, I enjoy exploring new data analysis tools and techniques, and I am always looking for opportunities to expand my knowledge and skills. Whether working on a team or independently, I am driven by the thrill of discovering new insights and the satisfaction of using data to solve complex problems.
+In my free time, I enjoy cooking, doing Japanese tea ceremonies, reading comic books, and watching anime!
 
 My CV in pdf.
 
