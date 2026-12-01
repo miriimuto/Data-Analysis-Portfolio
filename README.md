@@ -83,6 +83,8 @@ predictors of under-five mortality.
 **English Code:** [`Healthy_Life_Expectancy_Factors.pdf`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Healthy_Life_Expectancy_Factors.pdf)（English Code is AI-translated from Japanese Code : [`健康寿命の要因分析.pdf`](https://github.com/miriimuto/Data_Analysis_Portfolio_Japanese/blob/main/%E5%81%A5%E5%BA%B7%E5%AF%BF%E5%91%BD%E3%81%AE%E8%A6%81%E5%9B%A0%E5%88%86%E6%9E%90.pdf)
 )
 
+**Dataset:** [`Healthy Life Expectancy Analysis_data.xlsx`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Healthy%20Life%20Expectancy%20Analysis_data.xlsx)
+
 **Goal:** To examine the average healthy life expectancy of 47 prefectures in Japan to identify potential factors contributing it through multiple regression analysis.
 
 **Description:** 
