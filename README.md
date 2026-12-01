@@ -1,6 +1,6 @@
 # Mirii Muto Harayama - Data Analysis Portfolio
 
-# About
+## About
 
 Hi, I'm Mirii! I am a junior data analyst graduated from Royal Statistical Society (RSS)-accredited program at Datamix data science school located in Tokyo, Japan.
 
