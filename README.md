@@ -49,7 +49,7 @@ In this section I will list data analytics projects briefly describing the techn
 
 The dependent variable was defined as the ability to cover living expenses for at least two months after losing the main source of income. 
 
-After cleaning the data and engineering variables, I conducted exploratory data analysis (EDA) and fitted a logistic regression model. Then, assessed the final model using regression coefficients and 90% confidence intervals, identifying independent variables found to be statistically significant.
+After cleaning the data and engineering variables, I conducted exploratory data analysis (EDA) and fitted a logistic regression model. Then, assessed the final model using regression coefficients and 90% confidence intervals, discussing why identified variables were selected. 
 
 **Skills:** dataset construction, data cleaning & preprocessing, feature engineering, exploratory data analysis (EDA), hypothesis testing, data visualization, logistic regression.
 
