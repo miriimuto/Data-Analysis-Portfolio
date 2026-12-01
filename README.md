@@ -4,7 +4,7 @@
 
 Hi, I'm Mirii! I am a junior data analyst graduated from Royal Statistical Society (RSS)-accredited program at Datamix data science school located in Tokyo, Japan.
 
-I have an analytical background in political science and economics. I have developed a strong foundation in political science and economics and a passion for using data to uncover meaningful insights. I am excited to bring my technical and analytical skills to the field of data science as an entry-level data specialist.
+I have an analytical background in political science and economics. I have developed a strong foundation in political science and economics and a passion for using data to uncover meaningful insights. I am excited to bring my technical and analytical skills to the field of social sciences.
 
 During my studies, I especially worked on data analysis on social matters such as economic development and poverty alleviation, and honed my ability to work with complex data and developed a keen eye for identifying patterns and trends. I believe data analytics to be a powerful tool to uncover the facts and lead to effective countermeasures to solve social problems. 
 
