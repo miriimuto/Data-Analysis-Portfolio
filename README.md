@@ -105,7 +105,7 @@ School of Political Science & Economics - Bachelor in Economics (Apr 2018 - Mar 
 
 
 ## Data Analytics and Data Science Training
-- [Datamix Data Science School](https://www.openbadge-global.com/api/v1.0/openBadge/v2/Wallet/Public/GetAssertionShare/OHYxT0dKUE4rYk1rejhlSytFMTc2UT09)（Sep 2025 - Jun 2026): Data Scientist Training Program
+- Datamix Data Science School（Sep 2025 - Jun 2026): Data Scientist Training Program
   - Completed Royal Statistical Society (RSS)-accredited program; completion fulfills one of the requirements for the RSS International Data Analyst qualification.
   - Coursework: data visualization, exploratory data analysis (EDA), hypothesis testing, linear and logistic regression, causal inference, principal component analysis, supervised and unsupervised learning, time-series analysis, and random forests using tools such as Python, R, SQL, Excel, and Tableau.
 
@@ -126,9 +126,10 @@ School of Political Science & Economics - Bachelor in Economics (Apr 2018 - Mar 
 
 
 ## Certificates
-- [SQL Essential Training](https://www.linkedin.com/in/miriimuto/?locale=en-US)(Aug 2023) (LinkedIn Learning - National Association of State Boards of Accountancy)
-- Japan Statistical Society Certificate, Grade 2 (Nov 2026)
+- [Data Scientist Training Program Completion Certificate](https://www.openbadge-global.com/api/v1.0/openBadge/v2/Wallet/Public/GetAssertionShare/OHYxT0dKUE4rYk1rejhlSytFMTc2UT09)(Jun 2026)(DataMix Data Science School)
+- [Japan Statistical Society Certificate Grade 2](https://www.openbadge-global.com/api/v1.0/openBadge/v2/Wallet/Public/GetAssertionShare/dFR5aDZDOWFMZGh5UDZ3QXU2NUJwQT09) (Nov 2026)
   - regression analysis, calculus, matrix algebra, and hypothesis testing
+- [SQL Essential Training](https://www.linkedin.com/in/miriimuto/?locale=en-US)(Aug 2023) (LinkedIn Learning - National Association of State Boards of Accountancy)
 
 
 
