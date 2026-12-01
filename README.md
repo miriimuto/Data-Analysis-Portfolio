@@ -40,8 +40,7 @@ This is a repository to showcase skills, share projects and track my progress in
 In this section I will list data analytics projects briefly describing the technology stack used to solve cases.
 
 ### Critical Factors for Financial Resilience of Low-income Households in Kenya
-**Code:** [`Kenya_Financial_Resilience_Factors.ipynb`]
-(https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Kenya_Financial_Resilience_Factors.ipynb)
+**Code:** [`Kenya_Financial_Resilience_Factors.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Kenya_Financial_Resilience_Factors.ipynb)
 
 **Goal:** To determine what factors contribute the most to financial resilience of lower-income individuals in Kenya. 
 
