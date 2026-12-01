@@ -93,6 +93,8 @@ To ex
 
 
 **Description:** 
+
+This project includes the following steps: investigate correlation between average life expectancy and average healthy life expectancy, then 19 indicators data cleaning and preprocessing and EDA (exploratory data analysis).
 Analyzed individual-level data from Japan’s Ministry of Health, Labor and Welfare using correlation and multiple analysis to
 examine factors associated with individual’s healthy life expectancy, separately by gender.
 • Employment, sports participation, and vegetable intake associated with men’s healthy life expectancy; per capita income, age
