@@ -26,6 +26,7 @@ This is a repository to showcase skills, share projects and track my progress in
   - SPSS
     - [Regional Factors of Healthy Life Expectancy in Japan](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Healthy_Life_Expectancy_Factors.pdf)
   - Excel / Google Sheets
+  - 
 
       
 - [Education](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#education)
@@ -106,13 +107,22 @@ Apr 2018 - Mar 2023
   - Completed Royal Statistical Society (RSS)-accredited program; completion fulfills one of the requirements for the RSS International Data Analyst qualification.
   - Coursework: data visualization, exploratory data analysis (EDA), hypothesis testing, linear and logistic regression, causal inference, principal component analysis, supervised and unsupervised learning, time-series analysis, and random forests using tools such as Python, R, SQL, Excel, and Tableau.
 
+
 - FASID (Foundation for Advanced Studies on International Development)（Sep 2025）: Introduction to Statistics for International Development Practitioners
   - Completed 1-month training program studying quantitative survey design, descriptive and inferential statistics, t-tests using Excel and R.
+
   
 - FASID (Foundation for Advanced Studies on International Development)(Sep 2024): Introduction to Qualitative Research Methods
   - Completed 1-month training program studying survey design, data collection and analysis, including interview techniques and interview guide development.
 
 
+## Certificates
+- Japan Statistical Society Certificate, Grade 2 - regression analysis, calculus, matrix algebra, and hypothesis testing, 2026
+- 
+
+## Skills
+- Programming: R, Python, SQL, HTML/CSS
+- Software: Excel, SPSS, Git, Tableau
 
 
 ## Certificates
@@ -122,5 +132,4 @@ The best way to showcase skills is by doing and sharing your job done but someti
 - [Python for Data Science](https://coursera.org/share/a16ecd3de61dd794199c452586cba90c) (Feb 2023) (Coursera - University of Colorado Boulder)
 
 ## Contacts
-- LinkedIn: [@tiannaparris](https://www.linkedin.com/in/tianna-parris-9b6823176/)
-- Email: parristianna@yahoo.com
+- Email: miriimuto@icloud.com
