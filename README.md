@@ -25,6 +25,8 @@ This is a repository to showcase skills, share projects and track my progress in
     - [Factors Associated with Under-Five Mortality Across Countries](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Under_Five_Mortality_Factors.ipynb)
   - SPSS
     - [Regional Factors of Healthy Life Expectancy in Japan](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Healthy_Life_Expectancy_Factors.pdf)
+  - Excel / Google Sheets
+
       
 - [Education](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#education)
   
@@ -38,7 +40,8 @@ This is a repository to showcase skills, share projects and track my progress in
 In this section I will list data analytics projects briefly describing the technology stack used to solve cases.
 
 ### Critical Factors for Financial Resilience of Low-income Households in Kenya
-**Code:** [`Analyzing the Factors Contributing to the Success of a Movie.ipynb`](https://github.com/tiannaparris/PortfolioProjects/blob/main/Analyzing%20the%20Factors%20Contributing%20to%20the%20Success%20of%20a%20Movie.ipynb)
+**Code:** [`Kenya_Financial_Resilience_Factors.ipynb`]
+(https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Kenya_Financial_Resilience_Factors.ipynb)
 
 **Goal:** To determine what factors contribute the most to financial resilience of lower-income individuals in Kenya. 
 
