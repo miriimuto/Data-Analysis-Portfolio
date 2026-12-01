@@ -14,27 +14,26 @@ In my free time, I enjoy cooking, doing Japanese tea ceremonies, reading comic b
 
 This is a repository to showcase skills, share projects and track my progress in Data Analytics / Data Science related topics.
 
+
 ## Table of Contents
 - [About](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/dde94a7d91ecd92c29e159f8f9573f2bb0ef5392/README.md#about)
+  
 - [Portfolio Projects](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/dde94a7d91ecd92c29e159f8f9573f2bb0ef5392/README.md#portfolio-projects)
   - Python
-    - [Critical Factors for Financial Resilience of Low-income Households in Kenya](https://github.com/tiannaparris/Data-Analysis-Portfolio#analyzing-the-factors-contributing-to-the-success-of-a-movie)
-    - [Tech Store Sales Analysis](https://github.com/tiannaparris/Data-Analysis-Portfolio#tech-store-sales-analysis)  
-  - SQL
-    - [Covid 19 Data Exploration](https://github.com/tiannaparris/Data-Analysis-Portfolio#covid-19-data-exploration)
-    - [Nashville Housing Data Cleaning](https://github.com/tiannaparris/Data-Analysis-Portfolio#nashville-housing-data-cleaning)
+    - [Critical Factors for Financial Resilience of Low-income Households in Kenya](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/d982d2ef5ed5ec5d5605485def21a44555676378/Kenya_Financial_Resilience_Factors.ipynb)
   - R
-    - [Factors Associated with Under-Five Mortality Across Countries](https://github.com/tiannaparris/Data-Analysis-Portfolio#legendary-pok%C3%A9mon-analysis)
+    - [Factors Associated with Under-Five Mortality Across Countries](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/d982d2ef5ed5ec5d5605485def21a44555676378/Under_Five_Mortality_Factors.ipynb)
   - SPSS
-    - [Identify Regional Factors of Healthy Life Expectancy in Japan](https://github.com/tiannaparris/Data-Analysis-Portfolio#legendary-pok%C3%A9mon-analysis)
-  - Tableau---> [go to Tableau..](https://public.tableau.com/app/profile/tianna.parris)
-  - Power BI
+    - [Regional Factors of Healthy Life Expectancy in Japan](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/d982d2ef5ed5ec5d5605485def21a44555676378/Healthy_Life_Expectancy_Factors.pdf)
+      
+- [Education](https://github.com/tiannaparris/Data-Analysis-Portfolio/blob/main/README.md#education)
+  
+- [Certificates](https://github.com/tiannaparris/Data-Analysis-Portfolio/blob/main/README.md#certificates)
+  
+- [Contact](https://github.com/tiannaparris/Data-Analysis-Portfolio/blob/main/README.md#contacts)
   
 
 
-- [Education](https://github.com/tiannaparris/Data-Analysis-Portfolio/blob/main/README.md#education)  
-- [Certificates](https://github.com/tiannaparris/Data-Analysis-Portfolio/blob/main/README.md#certificates)
-- [Contact](https://github.com/tiannaparris/Data-Analysis-Portfolio/blob/main/README.md#contacts)
 ## Portfolio Projects
 In this section I will list data analytics projects briefly describing the technology stack used to solve cases.
 
