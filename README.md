@@ -20,7 +20,7 @@ This is a repository to showcase skills, share projects and track my progress in
   
 - [Portfolio Projects](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#portfolio-projects)
   - Python
-    - [Critical Factors for Financial Resilience of Low-income Households in Kenya](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Kenya_Financial_Resilience_Factors.ipynb)
+    - [Critical Factors for Financial Resilience of Low-income Households in Kenya](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#Critical-Factors-for-Financial-Resilience-of-Low-income-Households-in-Kenya)
   - R
     - [Factors Associated with Under-Five Mortality Across Countries](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Under_Five_Mortality_Factors.ipynb)
   - SPSS
@@ -30,7 +30,7 @@ This is a repository to showcase skills, share projects and track my progress in
       
 - [Education](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#education)
 
-- [Data Analytics/Science Training](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#Data-Analytics-Science-Training)
+- [Data Analytics/Science Training](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#Data-Analytics-/-Science-Training)
 
 - [Skills](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/README.md#skills)
   
