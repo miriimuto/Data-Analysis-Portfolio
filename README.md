@@ -26,11 +26,11 @@ This is a repository to showcase skills, share projects and track my progress in
   - SPSS
     - [Regional Factors of Healthy Life Expectancy in Japan](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/d982d2ef5ed5ec5d5605485def21a44555676378/Healthy_Life_Expectancy_Factors.pdf)
       
-- [Education](https://github.com/tiannaparris/Data-Analysis-Portfolio/blob/main/README.md#education)
+- [Education](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/ae20d65d7e2d564db07ad43667d675b13a65eaf8/README.md#education)
   
-- [Certificates](https://github.com/tiannaparris/Data-Analysis-Portfolio/blob/main/README.md#certificates)
+- [Certificates](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/ae20d65d7e2d564db07ad43667d675b13a65eaf8/README.md#certificates)
   
-- [Contact](https://github.com/tiannaparris/Data-Analysis-Portfolio/blob/main/README.md#contacts)
+- [Contact](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/ae20d65d7e2d564db07ad43667d675b13a65eaf8/README.md#contacts)
   
 
 
