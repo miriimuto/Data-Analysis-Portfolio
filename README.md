@@ -67,6 +67,8 @@ After cleaning the data and engineering variables, I conducted exploratory data 
 **English Code:** [`Under_Five_Mortality_Factors.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/154d18d7eb53577501fa0ba74aed9a92617cb519/Under_Five_Mortality_Factors.ipynb)（English Code is AI-translated from Japanese Code : [`世界の乳幼児死亡率の要因分析.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_Japanese/blob/a0599c70329a66874b4e96e1a18344bdd33d1815/%E4%B8%96%E7%95%8C%E3%81%AE%E4%B9%B3%E5%B9%BC%E5%85%90%E6%AD%BB%E4%BA%A1%E7%8E%87%E3%81%AE%E8%A6%81%E5%9B%A0%E5%88%86%E6%9E%90.ipynb)
 )
 
+**Dataset:** [`Under_Five_Mortality_Factors_data.csv`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Under_Five_Mortality_Factors_data.csv)
+
 **Goal:** The goal is to identify factors associated with under-five mortality by applying multiple regression analysis.
 
 **Description:** Using UNICEF 145 country-level data on under-five mortality from 1995–1996, this analysis examines 8 factors and identifies that associate with child mortality. The project includes the following steps: EDA using a scatterplot matrix to examine the relationships among variables and the outcome; assessment of linearity through simple regression models for selected independent variables; multiple regression analysis; model refinement through multicollinearity checks and regression diagnostics; fitting multiple models, including models with log-transformed variables; and model selection.
