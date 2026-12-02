@@ -47,7 +47,7 @@ In this section I will list data analytics projects briefly describing the techn
 **English Code:** [`Kenya_Financial_Resilience_Factors.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Kenya_Financial_Resilience_Factors.ipynb)（English Code is AI-translated from Japanese Code : [`ケニア低所得者の金融レジリエンス分析.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_Japanese/blob/main/%E3%82%B1%E3%83%8B%E3%82%A2%E4%BD%8E%E6%89%80%E5%BE%97%E8%80%85%E3%81%AE%E9%87%91%E8%9E%8D%E3%83%AC%E3%82%B7%E3%82%99%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B9%E5%88%86%E6%9E%90.ipynb)
 )
 
-**Dataset:** [``]()
+**Dataset:** [`microdata_2024_raw.csv.zip`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/da7fd5ba26ffb5fead573082fea2e5a07cbbfae9/microdata_2024_raw.csv.zip)
 
 **Goal:** To determine what factors contribute the most to the financial resilience of lower-income individuals in Kenya by logistic regression analysis.
 
@@ -69,7 +69,7 @@ After cleaning the data and engineering variables, I conducted exploratory data 
 **English Code:** [`Under_Five_Mortality_Factors.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/154d18d7eb53577501fa0ba74aed9a92617cb519/Under_Five_Mortality_Factors.ipynb)（English Code is AI-translated from Japanese Code : [`世界の乳幼児死亡率の要因分析.ipynb`](https://github.com/miriimuto/Data_Analysis_Portfolio_Japanese/blob/a0599c70329a66874b4e96e1a18344bdd33d1815/%E4%B8%96%E7%95%8C%E3%81%AE%E4%B9%B3%E5%B9%BC%E5%85%90%E6%AD%BB%E4%BA%A1%E7%8E%87%E3%81%AE%E8%A6%81%E5%9B%A0%E5%88%86%E6%9E%90.ipynb)
 )
 
-**Dataset:** [``]()
+**Dataset:** [`unicef96.csv`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/unicef96.csv)
 
 **Goal:** The goal is to identify factors associated with under-five mortality by applying multiple regression analysis.
 
@@ -87,7 +87,7 @@ predictors of under-five mortality.
 **English Code:** [`Healthy_Life_Expectancy_Factors.pdf`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Healthy_Life_Expectancy_Factors.pdf)（English Code is AI-translated from Japanese Code : [`健康寿命の要因分析.pdf`](https://github.com/miriimuto/Data_Analysis_Portfolio_Japanese/blob/main/%E5%81%A5%E5%BA%B7%E5%AF%BF%E5%91%BD%E3%81%AE%E8%A6%81%E5%9B%A0%E5%88%86%E6%9E%90.pdf)
 )
 
-**Dataset:** [``]()
+**Dataset:** [`Healthy Life Expectancy Analysis_data.xlsx`](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Healthy%20Life%20Expectancy%20Analysis_data.xlsx)
 
 **Goal:** To examine the average healthy life expectancy of 47 prefectures in Japan to identify potential factors contributing it through multiple regression analysis.
 
